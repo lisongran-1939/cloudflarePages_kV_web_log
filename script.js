@@ -4,8 +4,8 @@
     /* ============================================================
      *                   sunset_red的web_log!!!
      * ============================================================ */
-    const SITE_TITLE = 'sunset_red的web_log!!!';
-    const SITE_START = new Date('2026-08-16'); // 建站日期 2026.8.16
+    const SITE_TITLE = '黑袍的web_log!!!';
+    const SITE_START = new Date('2026-12-12'); // 建站日期 2026.8.16
 
     
     const POSTS = [
